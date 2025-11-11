@@ -1,0 +1,1 @@
+create a stock market prediction project using ml/dl for cse final year student that combines technical and sentimental analysis and never use synthetic data 
